@@ -5,11 +5,7 @@
 **Network Engineering · Cloud Computing · DevOps**
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0891B2&height=200&section=header&text=Building%20Infrastructure%20%26%20Automation&fontSize=27&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/GoshiHayashi">
     <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0891b2&style=flat" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-0891B2?style=flat" />
